@@ -40,19 +40,17 @@ I aim to combine my clinical experience, research expertise, and analytical skil
 
 I am particularly interested in:
 
-Evidence-based and patient-centred care
+  - Evidence-based and patient-centred care
 
-Preventive medicine and chronic disease management
+  - Preventive medicine and chronic disease management
 
-Rural and community-based healthcare
+  - Rural and community-based healthcare
 
-Social determinants of health and health equity
+  - Social determinants of health and health equity
 
-Women's health
+  - Women's health
 
-Knowledge translation and clinical decision-making
-
-Digital health and AI in healthcare to improve patient outcomes
+  - Digital health and AI in healthcare to improve patient outcomes
 
 **Personal Attributes**  
 I am a lifelong learner, a curious thinker, a compassionate physician, and a firm believer in the power of meaningful human connections. I value empathy, humility, integrity, and accountability in both my professional and personal life. I enjoy exploring different perspectives, solving complex problems, and learning from the experiences of others. I believe that learning becomes more meaningful when shared, and I find great fulfillment in supporting others in their personal and professional growth.
