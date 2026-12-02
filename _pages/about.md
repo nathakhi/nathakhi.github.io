@@ -14,7 +14,7 @@ Through my clinical practice, academic training, research, and community engagem
 This portfolio showcases selected academic, research, and data analytics projects that reflect my interdisciplinary interests and commitment to lifelong learning.
 
 **Education**  
-I hold a Bachelor of Medicine and Surgery (MBBS, equivalent to MD in Canada) and an MSc in Management from <b>Toronto Metropolitan University</b> (formerly Ryerson University).
+I hold a Bachelor of Medicine and Surgery (MBBS, equivalent to MD in Canada) and an MSc in Management from Toronto Metropolitan University (formerly Ryerson University).
 
 **Research and Technical Expertise**  
 My background in clinical medicine and health services research allows me to approach healthcare challenges from both clinical and system-level perspectives. I have experience in qualitative, quantitative, and mixed-methods research, with particular interests in translating scientific evidence into clinical practice and healthcare decision-making.
