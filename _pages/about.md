@@ -7,30 +7,44 @@ redirect_from:
   - /about.html
 ---
 **About Me**  
-I am a data-driven professional with a passion for using research and analytics to solve complex problems and improve systems. My natural curiosity and eagerness to explore new ideas drive me to constantly ask questions and seek answers. I enjoy diving deep into scientific literature, analyzing data, and conducting my own research to discover insights. My expertise spans both qualitative and quantitative research methodologies, and I excel at producing high-quality, professional reports.
+I am an internationally trained physician with a multidisciplinary background in clinical medicine, health services management, healthcare research, and data analytics. My clinical journey spans diverse healthcare settings, from rural and community-based practices to tertiary care hospitals, with experience across Medicine, Surgery, and Obstetrics and Gynecology. My recent Canadian clinical experiences in Family Medicine, Emergency Medicine, and Internal Medicine have further broadened my understanding of patient-centred care, interprofessional collaboration, and the Canadian healthcare system.
+
+Through my clinical practice, academic training, research, and community engagement, I have developed a strong interest in evidence-based medicine, preventive care, health equity, and improving healthcare access for diverse and underserved communities. My natural curiosity and eagerness to explore new ideas drive me to ask questions, seek answers, and continuously expand my knowledge. I am particularly interested in integrating clinical knowledge, scientific evidence, and emerging technologies to address complex healthcare challenges and improve patient outcomes.
+
+This portfolio showcases selected academic, research, and data analytics projects that reflect my interdisciplinary interests and commitment to lifelong learning.
 
 **Education**  
 I hold a Bachelor of Medicine and Surgery (MBBS, equivalent to MD in Canada) and an MSc in Management from <b>Toronto Metropolitan University</b> (formerly Ryerson University).
 
-**Technical Expertise**  
-I have a robust set of skills in data analysis and statistical modeling, which I apply to a wide range of data from various sources. My technical toolkit includes: 
+**Research and Technical Expertise**  
+My background in clinical medicine and health services research allows me to approach healthcare challenges from both clinical and system-level perspectives. I have experience in qualitative, quantitative, and mixed-methods research, with particular interests in translating scientific evidence into clinical practice and healthcare decision-making.
 
-- Data Science and Analytics: EDA (Exploratory Data Analysis), Exploratory Factor Analysis, Principal Component Analysis, Confirmatory Factor Analysis, Inferential Statistical Analysis, Hypothesis Testing, Data Visualization with Python, R, SPSS, AMOS
-- Machine Learning: Linear Regression, Logistic Regression, Decision Tree, Random Forest, Naive Bayes, K-Nearest Neighbors, K-Means, Principal Component Analysis, Neural Networks
-- Database Technology: SQL, MS SQL Server
-- Cloud Technology: Azure
-- Data Analysis and Reporting tools: Power BI, Tableau
-- Advanced Excel: VBA Macros, Vlookup, Index/Match, Pivot Tables, Dashboard
-- Softwares: 
-    - Developing and deploying survey- Qualtrics, Microsoft Forms, Google forms
-    - Qualitative Data Analysis- NVivo 12
-    - Reference Management Tool- Mendeley, Zotero
+My research and technical competencies include:
+
+**Healthcare Research**: Literature reviews, evidence synthesis, survey design, research ethics, scientific writing, and knowledge translation.
+**Qualitative Research**: Semi-structured interviews, thematic analysis, and qualitative data analysis using NVivo.
+**Quantitative Research**: Statistical modelling, hypothesis testing, regression analysis, factor analysis, and structural equation modelling.
+**Data Science and Machine Learning**: Exploratory data analysis, predictive modelling, and supervised and unsupervised machine learning.
+**Data Visualization and Reporting**: Tableau, Power BI, and interactive dashboard development.
+**Analytical Tools**: R, Python, SPSS, AMOS, SQL, and advanced Microsoft Excel.
+**Research Tools**: Qualtrics, NVivo, Mendeley, and Zotero.
 
 **Current Interest**  
-Recently, I've developed a strong interest in digital health, which has led me to pursue a professional certification in Health Informatics at Ryerson University. I'm excited to combine my research expertise and technical skills to create data-driven solutions that address the challenges faced by the current healthcare system and improve patient outcomes.
- 
+I aim to combine my clinical experience, research expertise, and analytical skills to drive meaningful improvements in patient care and healthcare delivery.
+
+I am particularly interested in:
+
+Evidence-based and patient-centred care
+Preventive medicine and chronic disease management
+Rural and community-based healthcare
+Social determinants of health and health equity
+Women's health
+Knowledge translation and clinical decision-making
+Digital health and AI in healthcare to improve patient outcomes
+
 **Personal Attributes**  
-Known as a problem-solver among friends, family, and colleagues, I frequently receive compliments for my innovative ideas, critical thinking, and communication skills. I love inspiring others to take action, whether it’s starting a new business, going back to school, or pursuing their dream careers. I thrive in team environments where I can learn from others, but I'm equally adept at working independently. I’m accustomed to fast-paced settings and excel at juggling multiple tasks within tight deadlines. I’m a quick learner who eagerly embraces new challenges and adopts new ideas, always upholding the highest standards of work ethics and integrity.
+I am a lifelong learner, a curious thinker, a compassionate physician, and a firm believer in the power of meaningful human connections. I value empathy, humility, integrity, and accountability in both my professional and personal life. I enjoy exploring different perspectives, solving complex problems, and learning from the experiences of others. I believe that learning becomes more meaningful when shared, and I find great fulfillment in supporting others in their personal and professional growth.
 
-On a personal note, I’m fun-loving, humorous, and an explorer at heart. As a strong-willed person, my motto is simple: "Never give up on your dream!"
+My diverse professional journey has taught me to embrace change, remain adaptable, and approach challenges with perseverance and an open mind. Beyond my professional interests, I enjoy exploring new places, trying new activities, connecting with people from different cultures, and broadening my horizons.
 
+Above all, my motto remains simple: **Never give up on your dream!**
