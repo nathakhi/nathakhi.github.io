@@ -22,11 +22,17 @@ My background in clinical medicine and health services research allows me to app
 My research and technical competencies include:
 
 **Healthcare Research**: Literature reviews, evidence synthesis, survey design, research ethics, scientific writing, and knowledge translation.
+
 **Qualitative Research**: Semi-structured interviews, thematic analysis, and qualitative data analysis using NVivo.
+
 **Quantitative Research**: Statistical modelling, hypothesis testing, regression analysis, factor analysis, and structural equation modelling.
+
 **Data Science and Machine Learning**: Exploratory data analysis, predictive modelling, and supervised and unsupervised machine learning.
+
 **Data Visualization and Reporting**: Tableau, Power BI, and interactive dashboard development.
+
 **Analytical Tools**: R, Python, SPSS, AMOS, SQL, and advanced Microsoft Excel.
+
 **Research Tools**: Qualtrics, NVivo, Mendeley, and Zotero.
 
 **Current Interest**  
@@ -35,11 +41,17 @@ I aim to combine my clinical experience, research expertise, and analytical skil
 I am particularly interested in:
 
 Evidence-based and patient-centred care
+
 Preventive medicine and chronic disease management
+
 Rural and community-based healthcare
+
 Social determinants of health and health equity
+
 Women's health
+
 Knowledge translation and clinical decision-making
+
 Digital health and AI in healthcare to improve patient outcomes
 
 **Personal Attributes**  
